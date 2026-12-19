@@ -1,0 +1,64 @@
+{
+  "title": "Guillermo del Toros Pinocchio",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Guillermo del Toros Pinocchio.mp4",
+  "segmentTime": 5,
+  "subtitles": [
+    {
+      "id": "indonesian",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesian.vtt",
+      "sourceFile": "Guillermo del Toros Pinocchio.Indonesian.srt",
+      "cues": 1491,
+      "default": true
+    },
+    {
+      "id": "indonesian_forced",
+      "lang": "id",
+      "label": "Indonesia (Forced)",
+      "file": "subs/indonesian_forced.vtt",
+      "sourceFile": "Guillermo del Toros Pinocchio.Indonesian (forced).srt",
+      "cues": 18,
+      "default": false
+    },
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "Guillermo del Toros Pinocchio.English.srt",
+      "cues": 2017,
+      "default": false
+    },
+    {
+      "id": "japanese_forced",
+      "lang": "ja",
+      "label": "Japanese (Forced)",
+      "file": "subs/japanese_forced.vtt",
+      "sourceFile": "Guillermo del Toros Pinocchio.Japanese (forced).srt",
+      "cues": 17,
+      "default": false
+    }
+  ],
+  "posterSource": "imdb:tt1488589",
+  "createdAt": "2026-12-19T22:02:00Z",
+  "imdbId": "tt1488589",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
